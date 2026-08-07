@@ -1,0 +1,12 @@
+.todo-content{
+    display: flex;
+    gap: 5px;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: start;
+}
+
+.todo-content button{
+    height: 20px; 
+    width: 60px;
+}
